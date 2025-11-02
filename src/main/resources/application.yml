@@ -1,0 +1,11 @@
+rate-limit:
+  default:
+    capacity: 100
+    refill-rate: 10
+    refill-interval-seconds: 60
+
+spring:
+ data:
+  redis:
+   host: localhost
+   port: 6379
